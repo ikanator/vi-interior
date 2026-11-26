@@ -134,3 +134,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* hero photos keep a fixed size when "more contacts" opens */
 .v2-hero-ba { align-self: start; }
 .v2-hero-ba figure { height: 500px; min-height: 0; }
+.v2-work .v2-work-desc { margin: 0 6px 8px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+/* realizacje: even cards, fixed photo height, no layout jumps */
+.v2-work-grid { align-items: stretch; }
+.v2-work { display: flex; flex-direction: column; }
+.v2-work .v2-work-desc { flex: 1; }
+@media (min-width: 768px) {
+  .v2-work-imgs, .v2-work-4 .v2-work-imgs { height: 230px; }
+  .v2-work figure, .v2-work-1 figure, .v2-work-4 figure { aspect-ratio: auto; height: 100%; }
+}
+@media (max-width: 767px) {
+  .v2-work-1 figure { aspect-ratio: 4/3; }
+}
